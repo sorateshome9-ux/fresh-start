@@ -1,0 +1,92 @@
+body {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 1.3rem;
+  background-color: hwb(0 100% 0% / 0.632);
+}
+header {
+  display: inline-block;
+  background-color: #4b3c72;
+  color: #060225;
+  margin-block-start: 0;
+  margin-block-end: 0;
+  width: 100%;
+}
+nav {
+  display: inline-block;
+  margin-right: 25px;
+}
+h1 {
+  display: inline-block;
+  margin-block-start: 0;
+  margin-block-end: 0;
+  margin-inline-end: 200px;
+}
+a {
+  font-weight: 600;
+  margin: 15px;
+  color: #060225;
+  text-decoration: none;
+}
+i {
+  color: #06022549;
+}
+.par {
+  display: inline-block;
+  margin-bottom: 0;
+  padding-bottom: 0;
+  width: 70%;
+  font-size: 5rem;
+  color: #111827;
+  font-weight: 1000;
+}
+.par2 {
+  margin-top: 0;
+  padding-top: 0;
+  margin-bottom: 0.2rem;
+  width: 90%;
+  font-size: 5rem;
+  color: #111827;
+  font-weight: 1000;
+}
+.par3 {
+  margin-top: 1.5rem;
+  padding-top: 0;
+  margin-bottom: 1.5rem;
+  width: 70%;
+  font-size: 2.5rem;
+  color: #111827;
+  font-weight: 550;
+}
+img {
+  display: inline-block;
+  width: 40%;
+  margin-left: 60%;
+  margin-top: -25%;
+}
+
+.main-par {
+  display: inline-block;
+
+  margin-left: 25px;
+}
+.first-link {
+  font: 1.5em;
+  display: inline-block;
+  margin-block-start: 30px;
+  margin-inline-start: 30px;
+  border: 2px black solid;
+  background-color: #0b0829;
+  padding: 8px 40px;
+  color: azure;
+  border-radius: 20px;
+}
+.first-link::after {
+  content: " ➟";
+  color: azure;
+}
+a:hover {
+  border: 1px solid #100e0e;
+  background-color: #6c599e;
+  padding: 5px;
+  border-radius: 12px;
+}
