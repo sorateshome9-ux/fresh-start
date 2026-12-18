@@ -85,8 +85,8 @@ img {
   color: azure;
 }
 a:hover {
-  border: 1px solid #100e0e;
-  background-color: #6c599e;
-  padding: 5px;
-  border-radius: 12px;
+  display: inline-block;
+  background-color: #332a77;
+  margin-block-start: 0;
+  margin-block-end: 0;
 }
