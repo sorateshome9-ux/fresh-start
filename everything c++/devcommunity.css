@@ -22,6 +22,7 @@ h1 {
   margin-inline-end: 200px;
 }
 a {
+  vertical-align: middle;
   font-weight: 600;
   margin: 15px;
   color: #060225;
