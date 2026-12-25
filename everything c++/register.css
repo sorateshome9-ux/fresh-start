@@ -1,0 +1,100 @@
+body {
+  background-color: #dad3e9f4;
+}
+header {
+  display: flex;
+  align-items: stretch;
+  background-color: #7f5ec7;
+  color: aliceblue;
+  justify-content: space-between;
+}
+h1 {
+  font-size: 1.8rem;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-inline: 16px;
+}
+
+header nav {
+  display: flex;
+  align-items: stretch;
+  margin-inline: 17px;
+}
+
+ul {
+  display: flex;
+  align-items: stretch;
+  list-style-type: none;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+ul li {
+  display: flex;
+}
+
+ul a {
+  display: flex;
+  align-items: center;
+  padding-inline: 14px;
+  text-decoration: none;
+  color: aliceblue;
+}
+
+ul a:hover {
+  background-color: azure;
+  color: rgb(68, 34, 142);
+}
+img {
+  background-color: #c8b9e7;
+  border-radius: 50px;
+  width: 500px;
+  height: 500px;
+  margin-top: 20px;
+}
+main {
+  height: 80vh;
+  display: flex;
+
+  justify-content: space-around;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+  width: 650px;
+}
+.registration-list {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+h2 {
+  font-size: 4rem;
+  margin-block: 5rem 0;
+}
+input,
+select {
+  font-size: 1.4rem;
+  padding: 12px 10px;
+  border: black 1px solid;
+  border-radius: 10px;
+}
+p {
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+button {
+  background-color: rgb(68, 34, 142);
+  margin: 20px 40px;
+  padding: 12px 30px;
+  border-radius: 20px;
+  width: 200px;
+  font-size: 1.4rem;
+  color: aliceblue;
+  border: 1px solid aliceblue;
+}

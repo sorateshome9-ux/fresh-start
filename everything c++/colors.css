@@ -1,0 +1,13 @@
+.box1 {
+  width: 500px;
+  background: radial-gradient(circle at top left, violet, red);
+  border: 1px solid black;
+  height: 400px;
+}
+
+.box2 {
+  border: 1px solid black;
+  width: 500px;
+  height: 400px;
+  background-color: hsl(240, 100%, 50%);
+}
